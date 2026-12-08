@@ -1,0 +1,15 @@
+# discord_ears.py が import する物だけ。版は、元の橋が動いている環境(Python 3.12.9・Windows 11)に入っている版。
+# Versions are the ones installed in the environment where the original bridge runs (Python 3.12.9, Windows 11).
+
+# 元の橋は、通話の暗号(DAVE)の下で声を受け取れる下の2つのフォークで動いている(本家の版では試していない)。
+# The original bridge runs on these two forks, which receive voice under DAVE (upstream not tried).
+# 入っている版: discord.py 2.8.0a5451+g44287ebe
+discord.py[voice] @ git+https://github.com/zacker150/discord.py@44287ebed119db388542691da2ce30c50a2081df
+# 入っている版: discord-ext-voice-recv 0.5.3a196
+discord-ext-voice-recv @ git+https://github.com/zacker150/discord-ext-voice-recv@146fda38d14796c0b881de09728df2cfe5628299
+
+davey==0.1.6          # DAVE の部品 / DAVE protocol implementation
+PyNaCl==1.6.2         # 声の通信の暗号 / voice transport encryption
+faster-whisper==1.2.1 # 字に起こす(ctranslate2 が一緒に入る)
+numpy==2.5.3
+audioop-lts; python_version >= "3.13"   # 3.13 で標準から外れた audioop の代わり(3.13 では未確認)

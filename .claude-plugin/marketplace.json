@@ -1,0 +1,12 @@
+{
+  "name": "kikitoru",
+  "owner": { "name": "kageyama-ai" },
+  "description": "A mod that delivers your own speech-to-text lines to a Claude Code session.",
+  "plugins": [
+    {
+      "name": "kikitoru",
+      "source": "./",
+      "description": "Delivers lines appended to a local JSONL file (e.g. your own speech-to-text output) to one Claude Code session as your own words."
+    }
+  ]
+}

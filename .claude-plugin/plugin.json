@@ -1,0 +1,30 @@
+{
+  "name": "kikitoru",
+  "version": "0.1.0",
+  "description": "Delivers lines appended to a local JSONL file (e.g. your own speech-to-text output) to one Claude Code session as your own words.",
+  "author": { "name": "kageyama-ai" },
+  "license": "MIT",
+  "keywords": ["voice", "speech-to-text", "mod", "jsonl", "inbox"],
+  "userConfig": {
+    "dir": {
+      "type": "string",
+      "title": "Inbox folder",
+      "description": "Folder that holds the three files below. Leave empty for .kikitoru in your home folder. A leading ~ means your home folder."
+    },
+    "inbox_file": {
+      "type": "string",
+      "title": "Inbox file (JSONL)",
+      "description": "File your writer appends to, one {\"text\": \"...\"} per line. Leave empty for inbox.jsonl in the inbox folder. A name, or a full path."
+    },
+    "session_file": {
+      "type": "string",
+      "title": "Session file",
+      "description": "File holding the one session id that receives the lines. Leave empty for session.txt in the inbox folder. A name, or a full path."
+    },
+    "off_file": {
+      "type": "string",
+      "title": "Off flag file",
+      "description": "While this file exists, nothing is delivered. Leave empty for off in the inbox folder. A name, or a full path."
+    }
+  }
+}
