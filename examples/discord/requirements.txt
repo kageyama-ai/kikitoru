@@ -13,3 +13,6 @@ PyNaCl==1.6.2         # 声の通信の暗号 / voice transport encryption
 faster-whisper==1.2.1 # 字に起こす(ctranslate2 が一緒に入る)
 numpy==2.5.3
 audioop-lts; python_version >= "3.13"   # 3.13 で標準から外れた audioop の代わり(3.13 では未確認)
+
+# --speak(口)で新しく要る物はない。声は Windows の声(System.Speech)か、別に入れた VOICEVOX のエンジンで作る。
+# --speak needs nothing more: speech comes from Windows System.Speech or a separately installed VOICEVOX engine.

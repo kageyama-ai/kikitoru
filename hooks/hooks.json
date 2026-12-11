@@ -1,4 +1,4 @@
 {
-  "description": "Hooks module: polls a local JSONL inbox and submits new lines to one session as the user's own words.",
+  "description": "Hooks module: polls a local JSONL inbox and submits new lines to one session as the user's own words, and appends that session's answers to a JSONL outbox.",
   "modules": ["./register.js"]
 }
